@@ -1,4 +1,4 @@
-##hotel management system##
+##hotel order  management system##
 
 class User:
     bill=0
